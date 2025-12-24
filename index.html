@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+  }
+
+  .form-container {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  label {
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px;
+    background: #00c853;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #00a844;
+  }
+
+  /* 📱 Mobile Optimization */
+  @media (max-width: 480px) {
+    .form-container {
+      margin: 10px;
+      padding: 16px;
+    }
+
+    h2 {
+      font-size: 18px;
+    }
+
+    input, select {
+      font-size: 16px;
+    }
+
+    button {
+      font-size: 18px;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="form-container">
+  <h2>Register for FREE Now!</h2>
+
+  <form>
+    <label>Name*</label>
+    <input type="text" required>
+
+    <label>Email ID*</label>
+    <input type="email" required>
+
+    <label>Phone Number*</label>
+    <input type="tel" placeholder="Enter without country code" required>
+
+    <label>Educational Qualification*</label>
+    <select required>
+      <option value="">Select</option>
+      <option>PUC</option>
+      <option>Diploma</option>
+      <option>B.E / B.Tech</option>
+      <option>M.Tech</option>
+    </select>
+
+    <label>Current Profile*</label>
+    <select required>
+      <option value="">Select</option>
+      <option>Student</option>
+      <option>Job Seeker</option>
+      <option>Working Professional</option>
+    </select>
+
+    <label>Year of Graduation*</label>
+    <select required>
+      <option value="">Select</option>
+      <option>2023</option>
+      <option>2024</option>
+      <option>2025</option>
+    </select>
+
+    <label>Speaking Language*</label>
+    <select required>
+      <option value="">Select</option>
+      <option>English</option>
+      <option>Kannada</option>
+      <option>Hindi</option>
+    </select>
+
+    <label>Course to explore*</label>
+    <select required>
+      <option value="">Select</option>
+      <option>C Programming</option>
+      <option>Python</option>
+      <option>AI & ML</option>
+      <option>Web Development</option>
+    </select>
+
+    <button type="submit">Register For Free</button>
+  </form>
+</div>
+
+</body>
+</html>
